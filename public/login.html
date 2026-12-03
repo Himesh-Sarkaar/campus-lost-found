@@ -10,13 +10,28 @@
   <nav><a href="index.html">Home</a><a href="login.html">Login</a><a href="register.html">Register</a></nav>
   <div class="container">
     <h1>Login</h1>
+    
+    <!-- Role Toggle -->
+    <div class="role-toggle">
+      <button type="button" id="studentLoginBtn" class="active">Student</button>
+      <button type="button" id="adminLoginBtn">Admin</button>
+    </div>
+
     <form id="loginForm">
-      <div class="form-group"><label>Email</label><input type="email" id="email" required></div>
-      <div class="form-group"><label>Password</label><input type="password" id="password" required></div>
-      <button type="submit">Login</button>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" id="email" required>
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" required>
+      </div>
+      <button type="submit" id="submitBtn">Login</button>
     </form>
     <p id="message" style="margin-top:1rem; color:red;"></p>
   </div>
   <script src="js/auth.js"></script>
 </body>
 </html>
+
+
